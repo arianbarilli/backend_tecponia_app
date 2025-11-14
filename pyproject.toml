@@ -1,0 +1,11 @@
+[project]
+name = "myapp"
+version = "0.1.0"
+description = "Consumidor RabbitMQ para o projeto TecPonia"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "firebase-admin>=7.1.0",
+    "paho-mqtt>=1.6.1",
+    "python-dotenv>=1.1.1",
+]

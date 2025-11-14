@@ -1,0 +1,12 @@
+.idx/
+.venv/
+venv/
+.env
+
+__pycache__/
+*.pyc
+
+firebase-credentials.json
+firerabbit-e3631-firebase-adminsdk-fbsvc-73105c6167.json
+
+.DS_Store
